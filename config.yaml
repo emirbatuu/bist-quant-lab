@@ -1,0 +1,329 @@
+# BIST Teknik Analiz Botu - Konfigürasyon
+
+watchlist:
+  # Borsa Istanbul genelinden dogrulanmis genis liste (yfinance icin .IS suffix zorunlu).
+  # yfinance uzerinde gercekten veri donen ~266 hisse - hatali/silinmis kodlar elenmistir.
+  # Ne kadar cok hisse olursa ilk calistirma o kadar uzun surer (veri cekme + gosterge hesaplama),
+  # ama SQLite cache sayesinde sonraki calistirmalar hizli olur.
+  - ACSEL.IS
+  - ADEL.IS
+  - ADESE.IS
+  - AEFES.IS
+  - AFYON.IS
+  - AGHOL.IS
+  - AGYO.IS
+  - AKBNK.IS
+  - AKCNS.IS
+  - AKENR.IS
+  - AKFGY.IS
+  - AKFYE.IS
+  - AKGRT.IS
+  - AKMGY.IS
+  - AKSA.IS
+  - AKSEN.IS
+  - AKSGY.IS
+  - AKSUE.IS
+  - ALARK.IS
+  - ALBRK.IS
+  - ALCAR.IS
+  - ALCTL.IS
+  - ALFAS.IS
+  - ALGYO.IS
+  - ALKA.IS
+  - ALKIM.IS
+  - ANELE.IS
+  - ANHYT.IS
+  - ANSGR.IS
+  - ARCLK.IS
+  - ARENA.IS
+  - ARSAN.IS
+  - ASELS.IS
+  - ASTOR.IS
+  - ASUZU.IS
+  - ATAGY.IS
+  - ATEKS.IS
+  - ATLAS.IS
+  - ATSYH.IS
+  - AVGYO.IS
+  - AVOD.IS
+  - AVTUR.IS
+  - AYCES.IS
+  - AYDEM.IS
+  - AYEN.IS
+  - AYES.IS
+  - AYGAZ.IS
+  - BAGFS.IS
+  - BAKAB.IS
+  - BALAT.IS
+  - BANVT.IS
+  - BASCM.IS
+  - BERA.IS
+  - BFREN.IS
+  - BIMAS.IS
+  - BIZIM.IS
+  - BJKAS.IS
+  - BLCYT.IS
+  - BOSSA.IS
+  - BRISA.IS
+  - BRKO.IS
+  - BRKSN.IS
+  - BRMEN.IS
+  - BRSAN.IS
+  - BRYAT.IS
+  - BSOKE.IS
+  - BTCIM.IS
+  - BUCIM.IS
+  - BURCE.IS
+  - BURVA.IS
+  - CANTE.IS
+  - CCOLA.IS
+  - CELHA.IS
+  - CEMAS.IS
+  - CEMTS.IS
+  - CIMSA.IS
+  - CLEBI.IS
+  - CMBTN.IS
+  - CMENT.IS
+  - COSMO.IS
+  - CRDFA.IS
+  - CWENE.IS
+  - DAGI.IS
+  - DARDL.IS
+  - DERIM.IS
+  - DESA.IS
+  - DESPC.IS
+  - DEVA.IS
+  - DGATE.IS
+  - DGGYO.IS
+  - DIRIT.IS
+  - DITAS.IS
+  - DMSAS.IS
+  - DOAS.IS
+  - DOCO.IS
+  - DOGUB.IS
+  - DOHOL.IS
+  - DURDO.IS
+  - DYOBY.IS
+  - DZGYO.IS
+  - ECILC.IS
+  - ECZYT.IS
+  - EDIP.IS
+  - EGEEN.IS
+  - EGGUB.IS
+  - EGPRO.IS
+  - EGSER.IS
+  - EKGYO.IS
+  - EKIZ.IS
+  - EMKEL.IS
+  - EMNIS.IS
+  - ENJSA.IS
+  - ENKAI.IS
+  - EPLAS.IS
+  - ERBOS.IS
+  - EREGL.IS
+  - ERSU.IS
+  - ESCOM.IS
+  - ETYAT.IS
+  - EUKYO.IS
+  - EUPWR.IS
+  - FENER.IS
+  - FLAP.IS
+  - FMIZP.IS
+  - FRIGO.IS
+  - FROTO.IS
+  - GARAN.IS
+  - GARFA.IS
+  - GEDIK.IS
+  - GEDZA.IS
+  - GENTS.IS
+  - GEREL.IS
+  - GESAN.IS
+  - GLBMD.IS
+  - GLRYH.IS
+  - GLYHO.IS
+  - GOLTS.IS
+  - GOODY.IS
+  - GOZDE.IS
+  - GRNYO.IS
+  - GSDDE.IS
+  - GSDHO.IS
+  - GSRAY.IS
+  - GUBRF.IS
+  - GWIND.IS
+  - HALKB.IS
+  - HALKS.IS
+  - HATEK.IS
+  - HEKTS.IS
+  - HLGYO.IS
+  - HURGZ.IS
+  - IDGYO.IS
+  - IEYHO.IS
+  - IHEVA.IS
+  - IHGZT.IS
+  - IHLAS.IS
+  - IHYAY.IS
+  - INDES.IS
+  - INFO.IS
+  - INTEM.IS
+  - IPEKE.IS
+  - ISBIR.IS
+  - ISCTR.IS
+  - ISDMR.IS
+  - ISFIN.IS
+  - ISGSY.IS
+  - ISGYO.IS
+  - ISMEN.IS
+  - ISYAT.IS
+  - IZMDC.IS
+  - JANTS.IS
+  - KAPLM.IS
+  - KAREL.IS
+  - KARSN.IS
+  - KARTN.IS
+  - KATMR.IS
+  - KAYSE.IS
+  - KCHOL.IS
+  - KENT.IS
+  - KERVN.IS
+  - KLGYO.IS
+  - KLMSN.IS
+  - KLSER.IS
+  - KMPUR.IS
+  - KNFRT.IS
+  - KONTR.IS
+  - KONYA.IS
+  - KORDS.IS
+  - KOZAA.IS
+  - KOZAL.IS
+  - KRDMA.IS
+  - KRDMB.IS
+  - KRDMD.IS
+  - KRGYO.IS
+  - KRONT.IS
+  - KRSTL.IS
+  - KRTEK.IS
+  - KSTUR.IS
+  - KUTPO.IS
+  - KUYAS.IS
+  - LINK.IS
+  - LKMNH.IS
+  - LOGO.IS
+  - LUKSK.IS
+  - MAALT.IS
+  - MAKTK.IS
+  - MARTI.IS
+  - MAVI.IS
+  - MEPET.IS
+  - MERIT.IS
+  - MERKO.IS
+  - METRO.IS
+  - MGROS.IS
+  - MIATK.IS
+  - MMCAS.IS
+  - MNDRS.IS
+  - MRGYO.IS
+  - MRSHL.IS
+  - MZHLD.IS
+  - NETAS.IS
+  - NIBAS.IS
+  - NTHOL.IS
+  - NUGYO.IS
+  - NUHCM.IS
+  - ODAS.IS
+  - OTKAR.IS
+  - OYAKC.IS
+  - PENTA.IS
+  - PETKM.IS
+  - PGSUS.IS
+  - PSGYO.IS
+  - RAYSG.IS
+  - RYGYO.IS
+  - RYSAS.IS
+  - SAHOL.IS
+  - SARKY.IS
+  - SASA.IS
+  - SELEC.IS
+  - SISE.IS
+  - SKBNK.IS
+  - SMRTG.IS
+  - SOKM.IS
+  - TABGD.IS
+  - TAVHL.IS
+  - TBORG.IS
+  - TCELL.IS
+  - THYAO.IS
+  - TKFEN.IS
+  - TOASO.IS
+  - TSKB.IS
+  - TTKOM.IS
+  - TTRAK.IS
+  - TUKAS.IS
+  - TUPRS.IS
+  - ULKER.IS
+  - VAKBN.IS
+  - VAKFN.IS
+  - VAKKO.IS
+  - VESBE.IS
+  - VESTL.IS
+  - YATAS.IS
+  - YEOTK.IS
+  - YKBNK.IS
+  - YUNSA.IS
+  - ZEDUR.IS
+  - ZOREN.IS
+benchmark: XU100.IS  # Beta hesaplaması için BIST100 endeksi
+
+data:
+  db_path: "data/bist_data.db"
+  history_period: "2y"      # yfinance download period
+  interval: "1d"
+  max_cache_age_hours: 12   # bu süreden eskiyse yeniden çek
+
+risk:
+  # 0-100 arası risk skoru filtresi (orta-yüksek risk toleransı)
+  min_score: 40
+  max_score: 80
+  weights:
+    volatility: 0.35   # ATR/fiyat
+    beta: 0.25
+    liquidity: 0.20    # ortalama hacim / piyasa değeri
+    drawdown: 0.20     # son 30 günlük max drawdown
+
+signals:
+  rsi_period: 14
+  rsi_lower: 40
+  rsi_upper: 60
+  ema_fast: 9
+  ema_mid: 21
+  ema_slow: 50
+  ema_trend: 200
+  volume_spike_multiplier: 1.5   # ortalama hacmin kaç katı = anormal hacim
+  min_confidence: 0.5
+
+report:
+  output_dir: "reports"
+  chart_dir: "charts"
+  top_n: 10
+  format: "markdown"   # markdown | html
+  frequency: "daily"   # daily | weekly
+
+telegram:
+  enabled: false   # true yaparsan .env'deki TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID kullanılır
+
+backtest:
+  holding_period_days: 5
+  # Islem basina, tek yon icin varsayilan maliyetler (TR araci kurum ortalamalarina
+  # yakin, temsili degerler - kendi komisyon oranini gir).
+  commission_pct: 0.15     # emir basina komisyon (%), giris+cikis icin 2x uygulanir
+  slippage_pct: 0.10       # beklenen fiyat ile gerceklesen fiyat farki (%), giris+cikis icin 2x uygulanir
+  walk_forward_splits: 4   # gecmis veriyi ardisik N parcaya bolup her parcada ayri test et
+
+paper_trading:
+  enabled: true
+  db_path: "data/bist_data.db"
+  starting_capital: 100000.0   # TL, tamamen sanal - gercek para degil
+  max_position_pct: 10.0       # portfoyun tek pozisyonda maksimum yuzdesi
+  max_concurrent_positions: 5
+  stop_loss_atr_mult: 2.0      # giris fiyatindan ATR*bu carpan kadar asagida stop
+  take_profit_atr_mult: 3.0    # giris fiyatindan ATR*bu carpan kadar yukarida hedef
+  max_holding_days: 15         # bu sureye kadar kapanmadiysa piyasa fiyatindan kapat

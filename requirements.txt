@@ -1,0 +1,13 @@
+yfinance>=0.2.40
+pandas>=2.0.0
+numpy>=1.24.0
+pandas-ta>=0.3.14b0
+matplotlib>=3.7.0
+mplfinance>=0.12.10
+plotly>=5.20.0
+streamlit>=1.35.0
+python-telegram-bot>=21.0
+python-dotenv>=1.0.0
+PyYAML>=6.0
+pytest>=8.0.0
+requests>=2.31.0
